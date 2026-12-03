@@ -1,88 +1,90 @@
 {
-  "generatedAt": "2026-12-02",
-  "ufClp": 41454,
-  "scraped": 558,
-  "catalogSize": 571,
-  "updated": 558,
-  "created": 0,
+  "generatedAt": "2026-12-03",
+  "ufClp": 41461,
+  "scraped": 527,
+  "catalogSize": 573,
+  "updated": 525,
+  "created": 2,
   "agotados": 0,
   "sources": {
     "mindicador": {
       "ok": true,
-      "ufClp": 41454
+      "ufClp": 41461
     },
     "ecomac": {
       "ok": true,
       "count": 16
     },
-    "galilea": {
-      "ok": true,
-      "count": 1
-    },
     "euro": {
       "ok": true,
-      "count": 18
+      "count": 19
     },
     "deisa": {
       "ok": true,
       "count": 9
     },
-    "aitue": {
+    "galilea": {
       "ok": true,
-      "count": 14
-    },
-    "los-silos": {
-      "ok": true,
-      "count": 0
-    },
-    "besalco": {
-      "ok": true,
-      "count": 14
+      "count": 1
     },
     "ingevec": {
       "ok": true,
       "count": 20
     },
-    "paz": {
+    "los-silos": {
       "ok": true,
-      "count": 26
+      "count": 0
     },
-    "ciclos": {
+    "aitue": {
       "ok": true,
-      "count": 2
+      "count": 14
     },
     "py": {
       "ok": true,
       "count": 28
     },
+    "ciclos": {
+      "ok": true,
+      "count": 2
+    },
     "santolaya": {
       "ok": true,
       "count": 24
+    },
+    "besalco": {
+      "ok": false,
+      "error": "Besalco no publicó el listado",
+      "count": 0
+    },
+    "fundamenta": {
+      "ok": false,
+      "error": "HTTP 503 for https://www.fundamenta.cl/proyectos-en-venta/",
+      "count": 0
+    },
+    "bricsa": {
+      "ok": true,
+      "count": 5
     },
     "socovesa": {
       "ok": true,
       "count": 23
     },
-    "fundamenta": {
-      "ok": false,
-      "error": "listado Fundamenta vacío",
-      "count": 0
-    },
     "subsidios-cl": {
       "ok": true,
       "count": 128
     },
-    "bricsa": {
-      "ok": true,
-      "count": 0
-    },
     "usatusubsidio": {
       "ok": true,
-      "count": 192
+      "count": 193
     },
     "enlace-bci": {
       "ok": true,
-      "count": 43
+      "count": 45
+    },
+    "paz": {
+      "ok": false,
+      "error": "fetch failed",
+      "count": 0
     }
   }
 }
