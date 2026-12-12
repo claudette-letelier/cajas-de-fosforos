@@ -1,35 +1,27 @@
 {
-  "generatedAt": "2026-12-11",
-  "ufClp": 41510,
-  "scraped": 528,
-  "catalogSize": 576,
-  "updated": 528,
-  "created": 0,
-  "agotados": 0,
+  "generatedAt": "2026-12-12",
+  "ufClp": 41518,
+  "scraped": 534,
+  "catalogSize": 577,
+  "updated": 533,
+  "created": 1,
+  "agotados": 1,
   "sources": {
     "mindicador": {
       "ok": true,
-      "ufClp": 41510
+      "ufClp": 41518
     },
     "ecomac": {
       "ok": true,
-      "count": 16
+      "count": 15
     },
-    "euro": {
+    "paz": {
       "ok": true,
-      "count": 19
-    },
-    "aitue": {
-      "ok": true,
-      "count": 14
+      "count": 25
     },
     "deisa": {
       "ok": true,
       "count": 9
-    },
-    "los-silos": {
-      "ok": true,
-      "count": 0
     },
     "ingevec": {
       "ok": true,
@@ -40,13 +32,21 @@
       "error": "listado Fundamenta vacío",
       "count": 0
     },
-    "ciclos": {
+    "los-silos": {
       "ok": true,
-      "count": 2
+      "count": 0
+    },
+    "aitue": {
+      "ok": true,
+      "count": 14
     },
     "galilea": {
       "ok": true,
       "count": 1
+    },
+    "ciclos": {
+      "ok": true,
+      "count": 2
     },
     "santolaya": {
       "ok": true,
@@ -69,14 +69,14 @@
       "ok": true,
       "count": 5
     },
-    "paz": {
+    "euro": {
       "ok": false,
       "error": "fetch failed",
       "count": 0
     },
     "subsidios-cl": {
       "ok": true,
-      "count": 128
+      "count": 129
     },
     "usatusubsidio": {
       "ok": true,
