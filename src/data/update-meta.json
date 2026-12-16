@@ -1,35 +1,49 @@
 {
   "generatedAt": "2026-12-16",
   "ufClp": 41558,
-  "scraped": 556,
-  "catalogSize": 581,
-  "updated": 552,
-  "created": 4,
-  "agotados": 1,
+  "scraped": 558,
+  "catalogSize": 584,
+  "updated": 555,
+  "created": 3,
+  "agotados": 0,
   "sources": {
     "mindicador": {
-      "ok": true,
-      "ufClp": 41558
+      "ok": false,
+      "error": "HTTP 500 for https://mindicador.cl/api/uf",
+      "ufClp": 41558,
+      "fallback": true
     },
     "ecomac": {
       "ok": true,
       "count": 16
     },
-    "euro": {
-      "ok": true,
-      "count": 19
-    },
     "deisa": {
       "ok": true,
       "count": 9
     },
-    "los-silos": {
-      "ok": true,
-      "count": 0
-    },
     "paz": {
       "ok": true,
       "count": 25
+    },
+    "euro": {
+      "ok": true,
+      "count": 19
+    },
+    "py": {
+      "ok": true,
+      "count": 28
+    },
+    "aitue": {
+      "ok": true,
+      "count": 15
+    },
+    "galilea": {
+      "ok": true,
+      "count": 1
+    },
+    "los-silos": {
+      "ok": true,
+      "count": 0
     },
     "ingevec": {
       "ok": true,
@@ -39,35 +53,23 @@
       "ok": true,
       "count": 2
     },
+    "fundamenta": {
+      "ok": false,
+      "error": "listado Fundamenta vacío",
+      "count": 0
+    },
     "santolaya": {
       "ok": true,
       "count": 24
-    },
-    "py": {
-      "ok": true,
-      "count": 28
     },
     "besalco": {
       "ok": false,
       "error": "Besalco no publicó el listado",
       "count": 0
     },
-    "aitue": {
-      "ok": true,
-      "count": 14
-    },
     "socovesa": {
       "ok": true,
       "count": 23
-    },
-    "galilea": {
-      "ok": true,
-      "count": 1
-    },
-    "fundamenta": {
-      "ok": false,
-      "error": "listado Fundamenta vacío",
-      "count": 0
     },
     "bricsa": {
       "ok": true,
@@ -75,7 +77,7 @@
     },
     "subsidios-cl": {
       "ok": true,
-      "count": 129
+      "count": 131
     },
     "usatusubsidio": {
       "ok": true,
@@ -83,7 +85,7 @@
     },
     "enlace-bci": {
       "ok": true,
-      "count": 44
+      "count": 43
     }
   }
 }

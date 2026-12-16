@@ -3372,8 +3372,8 @@ export const catalog = [
     "subsidies": [
       "Sin subsidio"
     ],
-    "priceFromUf": 2446,
-    "priceToUf": 2446,
+    "priceFromUf": 2299,
+    "priceToUf": 2299,
     "bedroomsMin": 1,
     "bedroomsMax": 2,
     "bathroomsMin": 1,
@@ -3934,9 +3934,9 @@ export const catalog = [
     "parking": "consultar",
     "delivery": "consultar",
     "areaM2": null,
-    "metroStation": "Universidad de Chile",
-    "metroLine": "L1",
-    "metroWalkMin": 10,
+    "metroStation": "Santa Rosa",
+    "metroLine": "L4A",
+    "metroWalkMin": 12,
     "connectivityScore": 4,
     "accessKind": "metro",
     "accessLabel": null,
@@ -3953,10 +3953,10 @@ export const catalog = [
       "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=webp,height=680,quality=90/Fachada-651f198d6a7539.webp",
       "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=webp,height=360,quality=90/fachadaprat-5fa1c35628c680.png",
       "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=auto,height=293,quality=90/fachadabalmaceda-663a9dca1564e8.webp?noIndexImage=1",
-      "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=auto,height=293,quality=90/RenderCOenlacefachadax-64f1f46981e5f5.webp?noIndexImage=1",
-      "https://cache.enlaceinmobiliario.cl/Fachada-651f198d6a7539.webp",
+      "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=auto,height=293,quality=90/FACHADALINKSMx-607f38ebca8bb7.png?noIndexImage=1",
       "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=auto,height=293,quality=90/fachadaboetsch-663e32ef068849.webp?noIndexImage=1",
-      "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=auto,height=293,quality=90/FACHADALINKSMx-607f38ebca8bb7.png?noIndexImage=1"
+      "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=auto,height=293,quality=90/RenderCOenlacefachadax-64f1f46981e5f5.webp?noIndexImage=1",
+      "https://cache.enlaceinmobiliario.cl/Fachada-651f198d6a7539.webp"
     ],
     "description": "Descripci n Vive en un lugar moderno, c�modo y perfectamente conectado en el coraz�n de Santiago Centro. Departamento full equipado con refrigerador y cortinas roller incluidos. �reas dise�adas para el descanso, el trabajo y el entretenimiento, todo en un solo lugar. Departamentos dise�ados con productos de �ltima tendencia combinado con una perfecta distribuci�n para habitar tu espacio de forma m�s c�moda.",
     "availability": "disponible",
@@ -6085,7 +6085,7 @@ export const catalog = [
       "DS19",
       "DS1"
     ],
-    "priceFromUf": 6305,
+    "priceFromUf": 5635,
     "priceToUf": 6305,
     "bedroomsMin": 1,
     "bedroomsMax": 3,
@@ -6107,18 +6107,18 @@ export const catalog = [
     "address": "Francisco Noguera 200, piso 11, Oficina 1104",
     "contactPhone": "+56971567524",
     "contactWhatsapp": "https://wa.me/56971567524",
-    "imageUrl": "https://py.cl/wp-content/uploads/2021/04/Cond.-Camino-el-Retiro_compra-sin-iva-400x225.png",
+    "imageUrl": "https://cache.enlaceinmobiliario.cl/thumbs/FrontisOriginal2/-68de925698f900.webp",
     "images": [
-      "https://py.cl/wp-content/uploads/2021/04/Cond.-Camino-el-Retiro_compra-sin-iva-400x225.png",
       "https://cache.enlaceinmobiliario.cl/thumbs/FrontisOriginal2/-68de925698f900.webp",
       "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=webp,height=680,quality=90/-68de925698f900.webp",
       "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=webp,height=360,quality=90/-68de911ef1e128.png",
       "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=webp,height=360,quality=90/-68de911f5e6198.png",
       "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=webp,height=360,quality=90/-68de911fdd29a7.png",
-      "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=webp,height=360,quality=90/-68de912063c816.png"
+      "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=webp,height=360,quality=90/-68de912063c816.png",
+      "https://py.cl/wp-content/uploads/2021/04/Cond.-Camino-el-Retiro_compra-sin-iva-400x225.png"
     ],
     "description": "Descubre Condominio Camino El Retiro II , una incre ble opci n de proyectos inmobiliarios en Padre Hurtado. Encuentra Casas de 3 dormitorio con precios atractivos desde 5.635 UF hasta 6.305 UF. No te pierdas tu mejor opci n en Condominio Camino El Retiro II!",
-    "availability": "agotado",
+    "availability": "disponible",
     "amenities": [
       "Juegos infantiles"
     ],
@@ -6193,6 +6193,8 @@ export const catalog = [
       "parkingUnknown": true,
       "deliveryUnknown": true,
       "metroEstimated": true,
+      "locationEstimated": true,
+      "locationSource": null,
       "priceIsDesde": true
     }
   },
@@ -7077,10 +7079,10 @@ export const catalog = [
     "imageUrl": "https://cache.enlaceinmobiliario.cl/thumbs/FrontisOriginal2/lautarook-68ffe7841d8b75.webp",
     "images": [
       "https://cache.enlaceinmobiliario.cl/thumbs/FrontisOriginal2/lautarook-68ffe7841d8b75.webp",
-      "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=auto,height=293,quality=90/FACHADA-616f57d71b9be5.webp?noIndexImage=1",
       "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=auto,height=293,quality=90/FACHADAFRONTALVPS-61f1fb4ca67593.webp?noIndexImage=1",
       "https://cache.enlaceinmobiliario.cl/FachadaCordilleraRefugio-62e2e0b15eac24.png?noIndexImage=1",
       "https://cache.enlaceinmobiliario.cl/FachadaFrontalRefugio-62e2e0b1b43758.png?noIndexImage=1",
+      "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=auto,height=293,quality=90/FACHADA-616f57d71b9be5.webp?noIndexImage=1",
       "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=auto,height=293,quality=90/FACHADA-616f6c35ef36e0.webp?noIndexImage=1"
     ],
     "description": "Descripci n Parque Condominio Don Lautaro esta pensado como un lugar ideal para vivir, a los pies de la cordillera, con una vista privilegiada y enmarcado por las nuevas y modernas urbanizaciones de la comuna de Pe�alol�n.",
@@ -11409,6 +11411,60 @@ export const catalog = [
     "availability": "disponible"
   },
   {
+    "id": "aitue-condominio-parque-del-valle",
+    "name": "Condominio Parque del Valle",
+    "developer": "Aitue",
+    "region": "Metropolitana",
+    "comuna": "Chile",
+    "propertyType": "casa",
+    "condition": "nuevo",
+    "subsidies": [
+      "Sin subsidio"
+    ],
+    "priceFromUf": 3446,
+    "priceToUf": 3446,
+    "bedroomsMin": 1,
+    "bedroomsMax": 2,
+    "bathroomsMin": 1,
+    "bathroomsMax": 1,
+    "parking": "consultar",
+    "delivery": "consultar",
+    "areaM2": null,
+    "metroStation": null,
+    "metroLine": null,
+    "metroWalkMin": null,
+    "connectivityScore": 2,
+    "accessKind": "metro",
+    "accessLabel": null,
+    "accessDetail": null,
+    "accessMode": "metro",
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "contactPhone": null,
+    "contactWhatsapp": null,
+    "imageUrl": "https://www.aitue.cl/wp-content/uploads/2026/12/14-12-2026_10-28-12_logo-1.png",
+    "images": [
+      "https://www.aitue.cl/wp-content/uploads/2026/12/14-12-2026_10-28-12_logo-1.png"
+    ],
+    "description": null,
+    "availability": "disponible",
+    "amenities": [],
+    "sources": [
+      {
+        "portal": "aitue",
+        "url": "https://www.aitue.cl/propiedades-casas/condominio-parque-del-valle/"
+      }
+    ],
+    "notes": "Importado desde Aitue",
+    "dataGaps": {
+      "parkingUnknown": true,
+      "deliveryUnknown": true,
+      "metroEstimated": true,
+      "priceIsDesde": true
+    }
+  },
+  {
     "id": "parque-eyzaguirre",
     "name": "Condominio Parque Eyzaguirre",
     "developer": "Inmobiliaria Noval",
@@ -11465,11 +11521,11 @@ export const catalog = [
     "description": "Descripci n Descubre Condominio Parque Eyzaguirre, ubicado en un tranquilo sector de Puente Alto cercano al R�o Maipo. Excelente conectividad por Av. Eyzaguirre y cercano a todo lo que necesitas (supermercados, colegios, jardines infantiles y centros de salud). En este proyecto de departamentos encontrar�s espacios pensados para disfrutar en familia.",
     "images": [
       "https://cache.enlaceinmobiliario.cl/thumbs/FrontisOriginal2/-6a75decfb67e93.webp",
+      "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=auto,height=293,quality=90/FACHADA-69133e0f267ff0.webp?noIndexImage=1",
       "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=auto,height=293,quality=90/.prgaleriax-67f92fbc54f0a2.webp?noIndexImage=1",
       "https://cache.enlaceinmobiliario.cl/.prgaleriax-67f92fe4d862e0.png?noIndexImage=1",
       "https://cache.enlaceinmobiliario.cl/.fgimagenesjacintosgaleria-67f92fe58f9ff6.png?noIndexImage=1",
       "https://cache.enlaceinmobiliario.cl/.fgimagenesjacintosgaleria-67f92fe72e3687.png?noIndexImage=1",
-      "https://cache.enlaceinmobiliario.cl/.fgimagenesjacintosgaleria-67f92fe5ed2ea0.png?noIndexImage=1",
       "https://x1iex46citdlwu7k.public.blob.vercel-storage.com/propiedades/condominio-parque-eyzaguirre/bf6127604421-22252.w1600-1024x768.webp",
       "https://x1iex46citdlwu7k.public.blob.vercel-storage.com/propiedades/condominio-parque-eyzaguirre/83b9d9775382-22238.w1600-1-1024x768.webp"
     ],
@@ -13675,6 +13731,8 @@ export const catalog = [
       "parkingUnknown": true,
       "deliveryUnknown": false,
       "metroEstimated": true,
+      "locationEstimated": true,
+      "locationSource": null,
       "priceIsDesde": true
     }
   },
@@ -17408,8 +17466,8 @@ export const catalog = [
     "subsidies": [
       "Sin subsidio"
     ],
-    "priceFromUf": 5326,
-    "priceToUf": 5326,
+    "priceFromUf": 5540,
+    "priceToUf": 5540,
     "bedroomsMin": 1,
     "bedroomsMax": 2,
     "bathroomsMin": 1,
@@ -18526,8 +18584,8 @@ export const catalog = [
     "parking": "consultar",
     "delivery": "consultar",
     "areaM2": null,
-    "metroStation": "Parque O'Higgins / Rondizzoni",
-    "metroLine": "L2",
+    "metroStation": "Santa Rosa / Parque O'Higgins / Rondizzoni",
+    "metroLine": "L4A/L2",
     "metroWalkMin": 10,
     "connectivityScore": 4,
     "accessKind": "metro",
@@ -18544,11 +18602,11 @@ export const catalog = [
       "https://cache.enlaceinmobiliario.cl/thumbs/FrontisOriginal2/-6ae26c23d46770.webp",
       "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=auto,height=293,quality=90/Fachada-651f198d6a7539.webp?noIndexImage=1",
       "https://cache.enlaceinmobiliario.cl/fachadaprat-5fa1c35628c680.png?noIndexImage=1",
-      "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=auto,height=293,quality=90/RenderCOenlacefachadax-64f1f46981e5f5.webp?noIndexImage=1",
       "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=auto,height=293,quality=90/fachadabalmaceda-663a9dca1564e8.webp?noIndexImage=1",
+      "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=auto,height=293,quality=90/RenderCOenlacefachadax-64f1f46981e5f5.webp?noIndexImage=1",
+      "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=auto,height=293,quality=90/fachadaboetsch-663e32ef068849.webp?noIndexImage=1",
       "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=webp,height=680,quality=90/-6ae26c23d46770.webp",
-      "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=auto,height=293,quality=90/FACHADALINKSMx-607f38ebca8bb7.png?noIndexImage=1",
-      "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=auto,height=293,quality=90/fachadaboetsch-663e32ef068849.webp?noIndexImage=1"
+      "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=auto,height=293,quality=90/FACHADALINKSMx-607f38ebca8bb7.png?noIndexImage=1"
     ],
     "description": "Descripci n Es un edificio de tan s�lo 201 departamentos distribuidos en 7 pisos. Los departamentos de los pisos superiores tienen vista al Parque, todos con conexi�n a lavadora, ventanas termopaneles y termo el�ctrico en cada tipolog�a. Tiene Lavander�a compartida para la comunidad, eLockers y estaci�n de carga de autos el�ctricos, siendo Pioneros en el compromiso de energ�a sustentable.",
     "availability": "disponible",
@@ -18565,7 +18623,7 @@ export const catalog = [
         "url": "https://www.enlaceinmobiliarios.cl/bci/santiago/departamento/edificio-parque-alamos/9653"
       }
     ],
-    "notes": "Ficha BCI: metro Parque O'Higgins / Rondizzoni. Precio y cupos pueden variar.",
+    "notes": "Ficha BCI: metro Santa Rosa / Parque O'Higgins / Rondizzoni. Precio y cupos pueden variar.",
     "dataGaps": {
       "parkingUnknown": true,
       "deliveryUnknown": true,
@@ -20096,10 +20154,11 @@ export const catalog = [
     "images": [
       "https://cache.enlaceinmobiliario.cl/thumbs/FrontisOriginal2/Diseosinttulo-6a3af855bc48e1.webp",
       "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=auto,height=293,quality=90/ZANARTUfachadaenlace-672660257a9283.webp?noIndexImage=1",
-      "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=auto,height=293,quality=90/GmannFachada-65566363301190.webp?noIndexImage=1",
       "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=auto,height=293,quality=90/FACHADA-6abc82f9506786.webp?noIndexImage=1",
       "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=auto,height=293,quality=90/Fachada-6a0e3aa2553271.webp?noIndexImage=1",
-      "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=webp,height=680,quality=90/Diseosinttulo-6a3af855bc48e1.webp"
+      "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=webp,height=680,quality=90/Diseosinttulo-6a3af855bc48e1.webp",
+      "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=webp,height=360,quality=90/Diseosinttulo-6a3af8245abbf1.png",
+      "https://cache.enlaceinmobiliario.cl/cdn-cgi/image/format=auto,height=293,quality=90/GmannFachada-65566363301190.webp?noIndexImage=1"
     ],
     "description": "Descripci n Edificio de 168 departamentos distribuidos en 11 pisos, con 166 bodegas, 171 estacionamientos y 26 adicionales para visitas. Su dise�o moderno se integra perfectamente en una de las mejores zonas de desarrollo residencial en la comuna de �u�oa, ideal tanto para iniciar una vida familiar como para quienes buscan independencia. Nuestro proyecto est� pensado para ofrecer comodidad y bienestar, con una ubicaci�n estrat�gica que te acerca a todo lo que necesitas. Departamentos dise�ados con productos de �ltima tendencia combinado con una perfecta distribuci�n para habitar tu espacio de forma m�s c�moda. Hall acogedor que recibe a residentes y visitantes con un ambiente c�lido y elegante. Con un dise�o moderno y sofisticado, este espacio amplio y luminoso marca el estilo distintivo del edificio, creando la primera impresi�n perfecta y reflejando la calidad del proyecto en su con…",
     "availability": "disponible",
@@ -20252,6 +20311,69 @@ export const catalog = [
     "accessLabel": null,
     "accessDetail": null,
     "availability": "disponible"
+  },
+  {
+    "id": "sub-538-edificios-vistas-del-rosario",
+    "name": "Edificios Vistas del Rosario",
+    "developer": "FG",
+    "region": "Coquimbo",
+    "comuna": "Coquimbo",
+    "propertyType": "departamento",
+    "condition": "nuevo",
+    "subsidies": [
+      "DS19"
+    ],
+    "priceFromUf": 3029,
+    "priceToUf": 3029,
+    "bedroomsMin": 1,
+    "bedroomsMax": 3,
+    "bathroomsMin": 1,
+    "bathroomsMax": 2,
+    "parking": "consultar",
+    "delivery": "consultar",
+    "areaM2": null,
+    "metroStation": null,
+    "metroLine": null,
+    "metroWalkMin": null,
+    "connectivityScore": 4,
+    "accessKind": "regional",
+    "accessLabel": "Ruta 5 Norte · Coquimbo",
+    "accessDetail": "Conurbación con La Serena · buses y 5 Norte",
+    "accessMode": "ruta5",
+    "lat": -29.971008,
+    "lng": -71.289772,
+    "address": "Av. Mirador Sur 3941",
+    "contactPhone": null,
+    "contactWhatsapp": null,
+    "imageUrl": "https://subsidioscl.sfo2.digitaloceanspaces.com/InmobiliariaFG/EdificiosVistasdelRosario/Inmobiliaria-FG_Edificios-Vistas-del-Rosario_galeria_17_538_na.jpg",
+    "images": [
+      "https://subsidioscl.sfo2.digitaloceanspaces.com/InmobiliariaFG/EdificiosVistasdelRosario/Inmobiliaria-FG_Edificios-Vistas-del-Rosario_galeria_17_538_na.jpg",
+      "https://subsidioscl.sfo2.digitaloceanspaces.com/InmobiliariaFG/EdificiosVistasdelRosario/Inmobiliaria-FG_Edificios-Vistas-del-Rosario_galeria_18_538_na.jpg",
+      "https://subsidioscl.sfo2.digitaloceanspaces.com/InmobiliariaFG/EdificiosVistasdelRosario/Inmobiliaria-FG_Edificios-Vistas-del-Rosario_galeria_3_538_na.jpg",
+      "https://subsidioscl.sfo2.digitaloceanspaces.com/InmobiliariaFG/EdificiosVistasdelRosario/Inmobiliaria-FG_Edificios-Vistas-del-Rosario_galeria_4_538_na.jpg",
+      "https://subsidioscl.sfo2.digitaloceanspaces.com/InmobiliariaFG/EdificiosVistasdelRosario/Inmobiliaria-FG_Edificios-Vistas-del-Rosario_galeria_5_538_na.jpg",
+      "https://subsidioscl.sfo2.digitaloceanspaces.com/InmobiliariaFG/EdificiosVistasdelRosario/Inmobiliaria-FG_Edificios-Vistas-del-Rosario_galeria_6_538_na.jpg"
+    ],
+    "description": "Proyecto departamentos ubicados en la comuna Coquimbo con DS01 Tramo IV, Inmobiliaria FG, departamentos con 1, 2 y 3 dormitorios",
+    "availability": "disponible",
+    "amenities": [
+      "Quincho"
+    ],
+    "sources": [
+      {
+        "portal": "subsidios-cl",
+        "url": "https://www.subsidios.cl/proyecto/538/edificios-vistas-del-rosario"
+      }
+    ],
+    "notes": "Ficha Subsidios.cl. Confirmá tipologías y cupos en el portal.",
+    "dataGaps": {
+      "parkingUnknown": true,
+      "deliveryUnknown": true,
+      "metroEstimated": true,
+      "priceIsDesde": true,
+      "locationEstimated": false,
+      "locationSource": "ficha"
+    }
   },
   {
     "id": "uts-el-portal-2",
@@ -23752,6 +23874,8 @@ export const catalog = [
       "parkingUnknown": true,
       "deliveryUnknown": true,
       "metroEstimated": true,
+      "locationEstimated": true,
+      "locationSource": null,
       "priceIsDesde": true
     }
   },
@@ -28866,6 +28990,69 @@ export const catalog = [
     "availability": "disponible"
   },
   {
+    "id": "sub-537-nova-vina",
+    "name": "Nova Viña",
+    "developer": "FG",
+    "region": "O'Higgins",
+    "comuna": "Rancagua",
+    "propertyType": "departamento",
+    "condition": "nuevo",
+    "subsidies": [
+      "DS19"
+    ],
+    "priceFromUf": 3119,
+    "priceToUf": 3119,
+    "bedroomsMin": 3,
+    "bedroomsMax": 3,
+    "bathroomsMin": 1,
+    "bathroomsMax": 2,
+    "parking": "consultar",
+    "delivery": "consultar",
+    "areaM2": null,
+    "metroStation": null,
+    "metroLine": null,
+    "metroWalkMin": null,
+    "connectivityScore": 4,
+    "accessKind": "regional",
+    "accessLabel": "Ruta 5 Sur · terminal Rancagua",
+    "accessDetail": "Corredor 5 Sur + buses urbanos · ~1 h a Santiago",
+    "accessMode": "ruta5",
+    "lat": -34.18657,
+    "lng": -70.741769,
+    "address": "Avenida El Parque Vi\\u00f1a Santa Blanca 0243",
+    "contactPhone": null,
+    "contactWhatsapp": null,
+    "imageUrl": "https://subsidioscl.sfo2.digitaloceanspaces.com/InmobiliariaFG/NovaVia/Inmobiliaria-FG_Nova-Via_galeria_9_537_na.jpg",
+    "images": [
+      "https://subsidioscl.sfo2.digitaloceanspaces.com/InmobiliariaFG/NovaVia/Inmobiliaria-FG_Nova-Via_galeria_9_537_na.jpg",
+      "https://subsidioscl.sfo2.digitaloceanspaces.com/InmobiliariaFG/NovaVia/Inmobiliaria-FG_Nova-Via_galeria_10_537_na.jpg",
+      "https://subsidioscl.sfo2.digitaloceanspaces.com/InmobiliariaFG/NovaVia/Inmobiliaria-FG_Nova-Via_galeria_11_537_na.jpg",
+      "https://subsidioscl.sfo2.digitaloceanspaces.com/InmobiliariaFG/NovaVia/Inmobiliaria-FG_Nova-Via_galeria_12_537_na.jpg",
+      "https://subsidioscl.sfo2.digitaloceanspaces.com/InmobiliariaFG/NovaVia/Inmobiliaria-FG_Nova-Via_galeria_5_537_na.jpg",
+      "https://subsidioscl.sfo2.digitaloceanspaces.com/InmobiliariaFG/NovaVia/Inmobiliaria-FG_Nova-Via_galeria_6_537_na.jpg"
+    ],
+    "description": "Proyecto departamentos ubicados en la comuna Rancagua con DS01 Tramo IV, Inmobiliaria FG, departamentos con 3 dormitorios",
+    "availability": "disponible",
+    "amenities": [
+      "Quincho"
+    ],
+    "sources": [
+      {
+        "portal": "subsidios-cl",
+        "url": "https://www.subsidios.cl/proyecto/537/nova-vina"
+      }
+    ],
+    "notes": "Ficha Subsidios.cl. Confirmá tipologías y cupos en el portal.",
+    "dataGaps": {
+      "parkingUnknown": true,
+      "deliveryUnknown": true,
+      "metroEstimated": true,
+      "priceIsDesde": true,
+      "locationEstimated": false,
+      "locationSource": "ficha"
+    }
+  },
+  {
     "id": "sub-395-nueva-aeropuerto-1",
     "name": "Nueva Aeropuerto 1",
     "developer": "y constructora\"",
@@ -31903,8 +32090,8 @@ export const catalog = [
     "subsidies": [
       "Sin subsidio"
     ],
-    "priceFromUf": 3600,
-    "priceToUf": 3600,
+    "priceFromUf": 3585,
+    "priceToUf": 3585,
     "bedroomsMin": 1,
     "bedroomsMax": 2,
     "bathroomsMin": 1,
@@ -34186,8 +34373,8 @@ export const catalog = [
     "subsidies": [
       "Sin subsidio"
     ],
-    "priceFromUf": 2915,
-    "priceToUf": 2915,
+    "priceFromUf": 2755,
+    "priceToUf": 2755,
     "bedroomsMin": 1,
     "bedroomsMax": 2,
     "bathroomsMin": 1,
@@ -35312,6 +35499,8 @@ export const catalog = [
       "parkingUnknown": true,
       "deliveryUnknown": true,
       "metroEstimated": true,
+      "locationEstimated": true,
+      "locationSource": null,
       "priceIsDesde": true
     }
   },
@@ -35389,8 +35578,8 @@ export const catalog = [
     "subsidies": [
       "Sin subsidio"
     ],
-    "priceFromUf": 3475,
-    "priceToUf": 3475,
+    "priceFromUf": 2808,
+    "priceToUf": 2808,
     "bedroomsMin": 1,
     "bedroomsMax": 2,
     "bathroomsMin": 1,
@@ -37672,8 +37861,8 @@ export const catalog = [
     "subsidies": [
       "Sin subsidio"
     ],
-    "priceFromUf": 1889,
-    "priceToUf": 1889,
+    "priceFromUf": 1885,
+    "priceToUf": 1885,
     "bedroomsMin": 1,
     "bedroomsMax": 2,
     "bathroomsMin": 1,
