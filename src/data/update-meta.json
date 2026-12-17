@@ -1,17 +1,27 @@
 {
-  "generatedAt": "2026-12-16",
+  "generatedAt": "2026-12-17",
   "ufClp": 41558,
-  "scraped": 558,
+  "scraped": 342,
   "catalogSize": 584,
-  "updated": 555,
-  "created": 3,
-  "agotados": 0,
+  "updated": 342,
+  "created": 0,
+  "agotados": 1,
   "sources": {
     "mindicador": {
       "ok": false,
-      "error": "HTTP 500 for https://mindicador.cl/api/uf",
+      "error": "HTTP 502 for https://mindicador.cl/api/uf",
       "ufClp": 41558,
       "fallback": true
+    },
+    "los-silos": {
+      "ok": false,
+      "error": "fetch failed",
+      "count": 0
+    },
+    "euro": {
+      "ok": false,
+      "error": "HTTP 403 for https://www.euroinmobiliaria.cl/proyectos?subsidio=1",
+      "count": 0
     },
     "ecomac": {
       "ok": true,
@@ -20,34 +30,6 @@
     "deisa": {
       "ok": true,
       "count": 9
-    },
-    "paz": {
-      "ok": true,
-      "count": 25
-    },
-    "euro": {
-      "ok": true,
-      "count": 19
-    },
-    "py": {
-      "ok": true,
-      "count": 28
-    },
-    "aitue": {
-      "ok": true,
-      "count": 15
-    },
-    "galilea": {
-      "ok": true,
-      "count": 1
-    },
-    "los-silos": {
-      "ok": true,
-      "count": 0
-    },
-    "ingevec": {
-      "ok": true,
-      "count": 21
     },
     "ciclos": {
       "ok": true,
@@ -58,34 +40,54 @@
       "error": "listado Fundamenta vacío",
       "count": 0
     },
-    "santolaya": {
+    "ingevec": {
       "ok": true,
-      "count": 24
+      "count": 21
+    },
+    "paz": {
+      "ok": true,
+      "count": 25
+    },
+    "galilea": {
+      "ok": true,
+      "count": 1
+    },
+    "py": {
+      "ok": true,
+      "count": 28
     },
     "besalco": {
       "ok": false,
       "error": "Besalco no publicó el listado",
       "count": 0
     },
+    "santolaya": {
+      "ok": true,
+      "count": 24
+    },
     "socovesa": {
       "ok": true,
       "count": 23
+    },
+    "aitue": {
+      "ok": true,
+      "count": 15
     },
     "bricsa": {
       "ok": true,
       "count": 5
     },
+    "usatusubsidio": {
+      "ok": true,
+      "count": 0
+    },
     "subsidios-cl": {
       "ok": true,
       "count": 131
     },
-    "usatusubsidio": {
-      "ok": true,
-      "count": 196
-    },
     "enlace-bci": {
       "ok": true,
-      "count": 43
+      "count": 42
     }
   }
 }
