@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-18",
   "ufClp": 41558,
-  "scraped": 342,
+  "scraped": 553,
   "catalogSize": 584,
-  "updated": 342,
+  "updated": 553,
   "created": 0,
-  "agotados": 1,
+  "agotados": 0,
   "sources": {
     "mindicador": {
       "ok": false,
@@ -13,44 +13,46 @@
       "ufClp": 41558,
       "fallback": true
     },
-    "los-silos": {
-      "ok": false,
-      "error": "fetch failed",
-      "count": 0
-    },
-    "euro": {
-      "ok": false,
-      "error": "HTTP 403 for https://www.euroinmobiliaria.cl/proyectos?subsidio=1",
-      "count": 0
-    },
     "ecomac": {
       "ok": true,
       "count": 16
+    },
+    "euro": {
+      "ok": true,
+      "count": 19
+    },
+    "paz": {
+      "ok": true,
+      "count": 25
+    },
+    "aitue": {
+      "ok": true,
+      "count": 15
+    },
+    "galilea": {
+      "ok": true,
+      "count": 1
     },
     "deisa": {
       "ok": true,
       "count": 9
     },
-    "ciclos": {
+    "los-silos": {
       "ok": true,
-      "count": 2
-    },
-    "fundamenta": {
-      "ok": false,
-      "error": "listado Fundamenta vacío",
       "count": 0
     },
     "ingevec": {
       "ok": true,
       "count": 21
     },
-    "paz": {
-      "ok": true,
-      "count": 25
+    "fundamenta": {
+      "ok": false,
+      "error": "listado Fundamenta vacío",
+      "count": 0
     },
-    "galilea": {
+    "ciclos": {
       "ok": true,
-      "count": 1
+      "count": 2
     },
     "py": {
       "ok": true,
@@ -65,25 +67,21 @@
       "ok": true,
       "count": 24
     },
-    "socovesa": {
-      "ok": true,
-      "count": 23
-    },
-    "aitue": {
-      "ok": true,
-      "count": 15
-    },
     "bricsa": {
       "ok": true,
       "count": 5
     },
-    "usatusubsidio": {
+    "socovesa": {
       "ok": true,
-      "count": 0
+      "count": 23
     },
     "subsidios-cl": {
       "ok": true,
       "count": 131
+    },
+    "usatusubsidio": {
+      "ok": true,
+      "count": 192
     },
     "enlace-bci": {
       "ok": true,
