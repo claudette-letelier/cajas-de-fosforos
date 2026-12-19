@@ -1,17 +1,15 @@
 {
-  "generatedAt": "2026-12-18",
-  "ufClp": 41558,
-  "scraped": 553,
+  "generatedAt": "2026-12-19",
+  "ufClp": 41582,
+  "scraped": 555,
   "catalogSize": 584,
-  "updated": 553,
+  "updated": 555,
   "created": 0,
-  "agotados": 0,
+  "agotados": 1,
   "sources": {
     "mindicador": {
-      "ok": false,
-      "error": "HTTP 502 for https://mindicador.cl/api/uf",
-      "ufClp": 41558,
-      "fallback": true
+      "ok": true,
+      "ufClp": 41582
     },
     "ecomac": {
       "ok": true,
@@ -25,17 +23,14 @@
       "ok": true,
       "count": 25
     },
-    "aitue": {
-      "ok": true,
-      "count": 15
-    },
-    "galilea": {
-      "ok": true,
-      "count": 1
-    },
     "deisa": {
       "ok": true,
       "count": 9
+    },
+    "fundamenta": {
+      "ok": false,
+      "error": "listado Fundamenta vacío",
+      "count": 0
     },
     "los-silos": {
       "ok": true,
@@ -45,18 +40,21 @@
       "ok": true,
       "count": 21
     },
-    "fundamenta": {
-      "ok": false,
-      "error": "listado Fundamenta vacío",
-      "count": 0
+    "aitue": {
+      "ok": true,
+      "count": 15
+    },
+    "galilea": {
+      "ok": true,
+      "count": 1
+    },
+    "py": {
+      "ok": true,
+      "count": 27
     },
     "ciclos": {
       "ok": true,
       "count": 2
-    },
-    "py": {
-      "ok": true,
-      "count": 28
     },
     "besalco": {
       "ok": false,
@@ -85,7 +83,7 @@
     },
     "enlace-bci": {
       "ok": true,
-      "count": 42
+      "count": 45
     }
   }
 }
