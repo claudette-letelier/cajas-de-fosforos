@@ -1,21 +1,17 @@
 {
-  "generatedAt": "2026-12-22",
+  "generatedAt": "2026-12-23",
   "ufClp": 41598,
   "scraped": 557,
-  "catalogSize": 586,
-  "updated": 555,
-  "created": 2,
-  "agotados": 0,
+  "catalogSize": 587,
+  "updated": 556,
+  "created": 1,
+  "agotados": 1,
   "sources": {
     "mindicador": {
       "ok": false,
-      "error": "fetch failed",
+      "error": "HTTP 502 for https://mindicador.cl/api/uf",
       "ufClp": 41598,
       "fallback": true
-    },
-    "euro": {
-      "ok": true,
-      "count": 19
     },
     "ecomac": {
       "ok": true,
@@ -25,21 +21,25 @@
       "ok": true,
       "count": 9
     },
-    "los-silos": {
+    "euro": {
       "ok": true,
-      "count": 0
+      "count": 19
     },
     "paz": {
       "ok": true,
       "count": 25
     },
-    "galilea": {
+    "los-silos": {
       "ok": true,
-      "count": 1
+      "count": 0
     },
     "ingevec": {
       "ok": true,
       "count": 21
+    },
+    "ciclos": {
+      "ok": true,
+      "count": 2
     },
     "fundamenta": {
       "ok": false,
@@ -50,9 +50,9 @@
       "ok": true,
       "count": 27
     },
-    "ciclos": {
+    "santolaya": {
       "ok": true,
-      "count": 2
+      "count": 24
     },
     "aitue": {
       "ok": true,
@@ -63,17 +63,17 @@
       "error": "Besalco no publicó el listado",
       "count": 0
     },
-    "bricsa": {
+    "galilea": {
       "ok": true,
-      "count": 5
+      "count": 1
     },
     "socovesa": {
       "ok": true,
       "count": 23
     },
-    "santolaya": {
+    "bricsa": {
       "ok": true,
-      "count": 24
+      "count": 5
     },
     "subsidios-cl": {
       "ok": true,
