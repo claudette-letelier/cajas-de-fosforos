@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-26",
-  "ufClp": 41638,
-  "scraped": 533,
+  "generatedAt": "2026-12-27",
+  "ufClp": 41646,
+  "scraped": 531,
   "catalogSize": 587,
-  "updated": 533,
+  "updated": 531,
   "created": 0,
-  "agotados": 0,
+  "agotados": 1,
   "sources": {
     "mindicador": {
       "ok": true,
-      "ufClp": 41638
+      "ufClp": 41646
     },
     "ecomac": {
       "ok": true,
@@ -19,51 +19,51 @@
       "ok": true,
       "count": 19
     },
+    "aitue": {
+      "ok": true,
+      "count": 15
+    },
+    "los-silos": {
+      "ok": true,
+      "count": 0
+    },
     "deisa": {
       "ok": true,
       "count": 9
     },
-    "galilea": {
+    "ingevec": {
       "ok": true,
-      "count": 1
+      "count": 21
     },
     "fundamenta": {
       "ok": false,
       "error": "listado Fundamenta vacío",
       "count": 0
     },
-    "los-silos": {
+    "ciclos": {
       "ok": true,
-      "count": 0
-    },
-    "ingevec": {
-      "ok": true,
-      "count": 21
-    },
-    "py": {
-      "ok": true,
-      "count": 27
-    },
-    "aitue": {
-      "ok": true,
-      "count": 15
-    },
-    "santolaya": {
-      "ok": true,
-      "count": 24
+      "count": 2
     },
     "besalco": {
       "ok": false,
       "error": "Besalco no publicó el listado",
       "count": 0
     },
-    "ciclos": {
+    "py": {
       "ok": true,
-      "count": 2
+      "count": 27
     },
     "socovesa": {
       "ok": true,
       "count": 23
+    },
+    "galilea": {
+      "ok": true,
+      "count": 1
+    },
+    "santolaya": {
+      "ok": true,
+      "count": 24
     },
     "bricsa": {
       "ok": true,
@@ -79,7 +79,7 @@
     },
     "enlace-bci": {
       "ok": true,
-      "count": 45
+      "count": 43
     },
     "paz": {
       "ok": false,
