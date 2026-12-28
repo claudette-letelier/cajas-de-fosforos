@@ -1,15 +1,17 @@
 {
-  "generatedAt": "2026-12-27",
+  "generatedAt": "2026-12-28",
   "ufClp": 41646,
-  "scraped": 531,
+  "scraped": 514,
   "catalogSize": 587,
-  "updated": 531,
+  "updated": 514,
   "created": 0,
-  "agotados": 1,
+  "agotados": 0,
   "sources": {
     "mindicador": {
-      "ok": true,
-      "ufClp": 41646
+      "ok": false,
+      "error": "fetch failed",
+      "ufClp": 41646,
+      "fallback": true
     },
     "ecomac": {
       "ok": true,
@@ -19,71 +21,71 @@
       "ok": true,
       "count": 19
     },
-    "aitue": {
-      "ok": true,
-      "count": 15
-    },
-    "los-silos": {
-      "ok": true,
-      "count": 0
-    },
     "deisa": {
       "ok": true,
       "count": 9
     },
-    "ingevec": {
+    "paz": {
       "ok": true,
-      "count": 21
+      "count": 25
+    },
+    "los-silos": {
+      "ok": true,
+      "count": 0
     },
     "fundamenta": {
       "ok": false,
       "error": "listado Fundamenta vacío",
       "count": 0
     },
+    "galilea": {
+      "ok": true,
+      "count": 1
+    },
+    "ingevec": {
+      "ok": true,
+      "count": 21
+    },
     "ciclos": {
       "ok": true,
       "count": 2
+    },
+    "py": {
+      "ok": true,
+      "count": 27
+    },
+    "santolaya": {
+      "ok": true,
+      "count": 24
     },
     "besalco": {
       "ok": false,
       "error": "Besalco no publicó el listado",
       "count": 0
     },
-    "py": {
+    "aitue": {
       "ok": true,
-      "count": 27
+      "count": 15
     },
     "socovesa": {
       "ok": true,
       "count": 23
     },
-    "galilea": {
-      "ok": true,
-      "count": 1
-    },
-    "santolaya": {
-      "ok": true,
-      "count": 24
-    },
     "bricsa": {
       "ok": true,
       "count": 5
-    },
-    "subsidios-cl": {
-      "ok": true,
-      "count": 131
     },
     "usatusubsidio": {
       "ok": true,
       "count": 194
     },
-    "enlace-bci": {
+    "subsidios-cl": {
       "ok": true,
-      "count": 43
+      "count": 132
     },
-    "paz": {
+    "enlace-bci": {
       "ok": false,
-      "error": "terminated",
+      "error": "HTTP 502 for https://www.enlaceinmobiliarios.cl/bci/listado/region-metropolitana/propiedades/todas/superficie/precios/dormitorios/subsidio-ds19",
       "count": 0
     }
   }
