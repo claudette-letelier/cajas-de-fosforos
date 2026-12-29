@@ -1,50 +1,44 @@
 {
-  "generatedAt": "2026-12-28",
-  "ufClp": 41646,
-  "scraped": 514,
-  "catalogSize": 587,
-  "updated": 514,
-  "created": 0,
+  "generatedAt": "2026-12-29",
+  "ufClp": 41662,
+  "scraped": 539,
+  "catalogSize": 589,
+  "updated": 537,
+  "created": 2,
   "agotados": 0,
   "sources": {
     "mindicador": {
-      "ok": false,
-      "error": "fetch failed",
-      "ufClp": 41646,
-      "fallback": true
+      "ok": true,
+      "ufClp": 41662
     },
     "ecomac": {
       "ok": true,
       "count": 17
     },
-    "euro": {
-      "ok": true,
-      "count": 19
-    },
     "deisa": {
       "ok": true,
       "count": 9
     },
-    "paz": {
-      "ok": true,
-      "count": 25
-    },
     "los-silos": {
       "ok": true,
       "count": 0
+    },
+    "ingevec": {
+      "ok": true,
+      "count": 21
     },
     "fundamenta": {
       "ok": false,
       "error": "listado Fundamenta vacío",
       "count": 0
     },
-    "galilea": {
+    "paz": {
       "ok": true,
-      "count": 1
+      "count": 25
     },
-    "ingevec": {
+    "aitue": {
       "ok": true,
-      "count": 21
+      "count": 15
     },
     "ciclos": {
       "ok": true,
@@ -58,14 +52,14 @@
       "ok": true,
       "count": 24
     },
+    "galilea": {
+      "ok": true,
+      "count": 1
+    },
     "besalco": {
       "ok": false,
       "error": "Besalco no publicó el listado",
       "count": 0
-    },
-    "aitue": {
-      "ok": true,
-      "count": 15
     },
     "socovesa": {
       "ok": true,
@@ -75,18 +69,22 @@
       "ok": true,
       "count": 5
     },
-    "usatusubsidio": {
-      "ok": true,
-      "count": 194
+    "euro": {
+      "ok": false,
+      "error": "fetch failed",
+      "count": 0
     },
     "subsidios-cl": {
       "ok": true,
-      "count": 132
+      "count": 133
+    },
+    "usatusubsidio": {
+      "ok": true,
+      "count": 195
     },
     "enlace-bci": {
-      "ok": false,
-      "error": "HTTP 502 for https://www.enlaceinmobiliarios.cl/bci/listado/region-metropolitana/propiedades/todas/superficie/precios/dormitorios/subsidio-ds19",
-      "count": 0
+      "ok": true,
+      "count": 42
     }
   }
 }
