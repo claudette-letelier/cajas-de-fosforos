@@ -1,23 +1,31 @@
 {
-  "generatedAt": "2026-12-29",
-  "ufClp": 41662,
-  "scraped": 539,
-  "catalogSize": 589,
-  "updated": 537,
-  "created": 2,
-  "agotados": 0,
+  "generatedAt": "2026-12-30",
+  "ufClp": 41670,
+  "scraped": 562,
+  "catalogSize": 592,
+  "updated": 559,
+  "created": 3,
+  "agotados": 2,
   "sources": {
     "mindicador": {
       "ok": true,
-      "ufClp": 41662
+      "ufClp": 41670
     },
     "ecomac": {
       "ok": true,
       "count": 17
     },
+    "euro": {
+      "ok": true,
+      "count": 22
+    },
     "deisa": {
       "ok": true,
       "count": 9
+    },
+    "paz": {
+      "ok": true,
+      "count": 25
     },
     "los-silos": {
       "ok": true,
@@ -32,13 +40,18 @@
       "error": "listado Fundamenta vacío",
       "count": 0
     },
-    "paz": {
+    "galilea": {
       "ok": true,
-      "count": 25
+      "count": 1
     },
-    "aitue": {
+    "santolaya": {
       "ok": true,
-      "count": 15
+      "count": 24
+    },
+    "besalco": {
+      "ok": false,
+      "error": "Besalco no publicó el listado",
+      "count": 0
     },
     "ciclos": {
       "ok": true,
@@ -48,31 +61,17 @@
       "ok": true,
       "count": 27
     },
-    "santolaya": {
+    "aitue": {
       "ok": true,
-      "count": 24
-    },
-    "galilea": {
-      "ok": true,
-      "count": 1
-    },
-    "besalco": {
-      "ok": false,
-      "error": "Besalco no publicó el listado",
-      "count": 0
+      "count": 15
     },
     "socovesa": {
       "ok": true,
-      "count": 23
+      "count": 22
     },
     "bricsa": {
       "ok": true,
       "count": 5
-    },
-    "euro": {
-      "ok": false,
-      "error": "fetch failed",
-      "count": 0
     },
     "subsidios-cl": {
       "ok": true,
@@ -84,7 +83,7 @@
     },
     "enlace-bci": {
       "ok": true,
-      "count": 42
+      "count": 44
     }
   }
 }
